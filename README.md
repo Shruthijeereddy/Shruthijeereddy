@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**Shruthijeereddy/Shruthijeereddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Shruthi 👋
 
-Here are some ideas to get you started:
+🎓 B.Tech Computer Science (Data Science) student  
+📊 Aspiring Data Analyst passionate about turning data into insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+- Python
+- SQL
+- Data Analysis
+- Power BI
+- Data Visualization
+- Exploratory Data Analysis (EDA)
+
+## 📁 Projects
+- Glassdoor Company Analysis Dashboard
+- HR Analytics Dashboard
+- Data Analysis Practice Projects
+
+## 🚀 Currently Learning
+- Advanced SQL
+- Business Data Analytics
+- Dashboard Development
+
+## 📫 Connect With Me
+LinkedIn: https://www.linkedin.com/in/jeereddy-shruthi-a2b57a276
